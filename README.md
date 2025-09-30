@@ -5,7 +5,7 @@ A beginner-friendly To-Do List application built with **HTML, CSS, and JavaScrip
 
 
 ## Demo
-Live demo: https://your-username.github.io/todo-app/
+Live demo: https://briiixx.github.io/todo-app/
 
 
 ## How to run
